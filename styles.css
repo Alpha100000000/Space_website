@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    height: 100vh;
+    background-image: url("images/galaxy.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+
+.container {
+    text-align: center;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+    box-shadow: 0 0 15px #7b6cff;
+    padding: 10px 25px;
+    font-size: 16px;
+    background: #6a5acd;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "Orbitron", sans-serif;
+}
+
+.btn:hover {
+    background: #7b6cff;
+}
+
+/* ===== SCI-FI TEXT ===== */
+.sci-fi-text {
+    font-size: 48px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: #9dfcff;
+
+    text-shadow:
+        0 0 5px #9dfcff,
+        0 0 10px #4cc9f0,
+        0 0 20px #4cc9f0,
+        0 0 40px #7209b7;
+
+    font-family: "Orbitron", Arial, sans-serif;
+    animation: glowPulse 2.5s infinite ease-in-out;
+}
+
+@keyframes glowPulse {
+    0% { text-shadow: 0 0 5px #9dfcff; }
+    50% { text-shadow: 0 0 25px #4cc9f0; }
+    100% { text-shadow: 0 0 5px #9dfcff; }
+}
+
+/* ===== TERMS SECTION ===== */
+.terms-section {
+    background: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.terms-content {
+    max-width: 800px;
+    margin: auto;
+    color: #333;
+}
+
+.terms-content h2 {
+    font-family: "Orbitron", sans-serif;
+    margin-bottom: 20px;
+}
+
+.terms-content p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
